@@ -2,9 +2,7 @@
 At first, JavaScript was chosen as programming language.  
 The input layers are represented as one line.  
 The line could contain any number of elements -> arbitrary size of input.  
-For multiplying these matrices with weights, a matrix multiplication has to be implemented.
-
-**Forward Propagation**:
+For multiplying these matrices with weights, a matrix multiplication has to be implemented.  
 
 First questions:
 How much input data -> how many neurons?  
@@ -20,4 +18,8 @@ Important is that these functions are nonlinear.
 Possible functions that can be used in our implementation: sigmoid, hyperbolic tangent ...  
 have a look on https://towardsdatascience.com/coding-neural-network-forward-propagation-and-backpropagtion-ccf8cf369f76  
 
+First approach: using sigmoid for each layer  
+
+**Forward Propagation**:  
+multiplyiy the matrices of each layer with the following layer-matrix and the activation function
 
